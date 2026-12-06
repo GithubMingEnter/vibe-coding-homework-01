@@ -1535,3 +1535,69 @@ Adapted from the Game Studio plugin snapshot in `skills/original/game-studio/` a
 详细结果和未覆盖项记录在 [测试报告](/home/ming/class_ws/First_homework/reports/test-report.md)，移动端模拟截图位于 [evidence](/home/ming/class_ws/First_homework/evidence/screenshots/robot-v2-mobile.png)。真实手机触控、人工通关和 GitHub Pages 公网部署仍待验证。
 
 ---
+
+
+**OpenAI Codex**
+
+<command_sessions>
+Current command sessions for this thread (supersedes earlier snapshots). Exited sessions retain results for write_stdin. In-use sessions are temporarily busy with a tool interaction or result finalization.
+70481: exited; poll to collect
+75616: running
+80845: running
+84762: running
+</command_sessions>
+
+---
+
+
+**User**
+
+check - [ ] 个人主页正常加载\
+\- [ ] 导航按钮可以使用\
+\- [ ] 桌面端页面布局正常\
+\- [ ] 移动端页面布局正常\
+\- [ ] 机器人移动正常\
+\- [ ] 碰撞检测正常\
+\- [ ] 物品推动正常\
+\- [ ] 游戏胜利判定正确\
+\- [ ] 重新开始功能正常\
+\- [ ] 撤销操作正常\
+\- [ ] 所有关卡均可完成\
+\- [ ] 改造后的 Skill 成功调用\
+\- [ ] Skill Reference 正确加载\
+\- [ ] 浏览器控制台无未处理错误\
+\- [ ] GitHub Pages 公网访问正常
+
+---
+
+
+**OpenAI Codex**
+
+我会按清单逐项复核现有测试证据，并补做能在当前环境中执行的浏览器检查；公网访问会以实际部署状态为准。测试与证据检查将使用 `robot-game-studio` 的相关指引。
+
+---
+
+
+**OpenAI Codex**
+
+已复核本地页面和游戏。当前主要未完成项是 **GitHub Pages 公网访问**；手机真实触控和部分碰撞边界也需要补测。
+
+- [x] 个人主页正常加载：本地服务返回 HTTP 200。
+- [x] 导航按钮可以使用：导航目标均存在；此前实际点击过“项目”和“游戏”入口。
+- [x] 桌面端页面布局正常：检查过桌面截图及 1440 像素宽度。
+- [ ] 移动端页面布局正常：320、390 像素模拟宽度未发现横向溢出，已查看模拟截图；**真实手机尚未验收**。
+- [x] 机器人移动正常：浏览器自动执行了键盘移动和方向按钮操作。
+- [ ] 碰撞检测正常：墙体阻挡已验证；**物品被其他物品阻挡等边界情况尚未覆盖**。
+- [x] 物品推动正常：自动通关过程中成功推动并收纳物品。
+- [x] 游戏胜利判定正确：三关均达到 `3 / 3` 并显示胜利提示。
+- [x] 重新开始功能正常：重置后步数和收纳数量恢复初始值。
+- [x] 撤销操作正常：验证了普通撤销和胜利后的撤销。
+- [x] 所有关卡均可完成：浏览器自动操作分别以 14、19、21 步通关。
+- [x] 改造后的 Skill 成功调用：此前通过 Codex 显式调用验证。
+- [x] Skill Reference 正确加载：此前的显式调用实际读取了关卡设计 reference；本次检查也读取了测试和部署 references。
+- [x] 浏览器控制台无未处理错误：本次自动加载和操作期间未捕获页面错误。
+- [ ] GitHub Pages 公网访问正常：根据仓库地址推测的 Pages 地址返回 **HTTP 404**；当前环境没有 `gh` 命令，尚未确认仓库实际 Pages 配置或自定义域名。
+
+测试细节和已知限制见 [测试报告](/home/ming/class_ws/First_homework/reports/test-report.md)。本次检查没有修改项目文件。
+
+---

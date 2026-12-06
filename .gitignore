@@ -1,0 +1,8 @@
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Local dependencies and generated output
+node_modules/
+coverage/
+*.log

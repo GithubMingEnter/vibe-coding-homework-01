@@ -41,9 +41,13 @@
       </div>
     </section>
     <section class="section wrap" id="play">
-      <div class="game-panel"><div><p class="eyebrow">04 / PLAYGROUND</p><h2>机器人收纳挑战<span class="period">.</span></h2><p>Robot Storage Challenge<br><span>游戏正在开发中，敬请期待。</span></p><span class="coming-soon"><span class="status-dot"></span> 开发中</span></div></div>
+      <div class="game-panel game-layout" id="storage-game" aria-labelledby="game-title">
+        <div class="game-intro"><p class="eyebrow">04 / PLAYGROUND</p><h2 id="game-title">机器人收纳挑战<span class="period">.</span></h2><p>Robot Storage Challenge<br><span>将三个物品推入收纳区域。点击棋盘后使用方向键或 WASD，手机可使用方向按钮。</span></p><div class="game-stats"><span>已收纳 <strong id="game-progress">0 / 3</strong></span><span>步数 <strong id="game-steps">0</strong></span></div><p id="game-message" class="game-message" role="status" aria-live="polite">准备就绪，开始收纳！</p><button class="game-reset" type="button" id="game-reset">重新开始 ↺</button></div>
+        <div class="game-area"><div class="game-board" id="game-board" tabindex="0" role="img" aria-label="游戏棋盘。点击后使用方向键或 WASD 控制机器人。"></div><div class="game-legend"><span>🤖 机器人</span><span>■ 物品</span><span>◇ 收纳区</span></div><div class="game-controls" aria-label="方向控制"><button type="button" data-direction="up" aria-label="向上">↑</button><button type="button" data-direction="left" aria-label="向左">←</button><button type="button" data-direction="down" aria-label="向下">↓</button><button type="button" data-direction="right" aria-label="向右">→</button></div></div>
+      </div>
     </section>
   </main>
   <footer class="footer wrap"><a class="brand" href="#top"><span class="brand-mark">D<span>.</span></span> DEEPMING</a><p>微信：Ming_V_x</p><a href="#top">返回顶部 ↑</a></footer>
+  <script src="js/game.js" defer></script>
 </body>
 </html>
